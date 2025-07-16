@@ -1,4 +1,4 @@
-# Ansi-C Notes 2025-07-10
+# ANSI-C Notes 2025-07-10
 
 Agenda Items:
 
