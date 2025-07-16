@@ -1,5 +1,3 @@
-# ANSI-C Notes 2025-07-10
-
 Agenda Items:
 
 - Review process and state of repo
