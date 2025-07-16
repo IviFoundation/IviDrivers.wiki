@@ -1,4 +1,4 @@
-## Agenda
+Agenda
 
 - Review process and form, are things going OK?
 
@@ -13,3 +13,6 @@
   - Strong Typing
   - Driver Metadata
   - IVI-C and IVI-AnsiC
+
+## Discussion
+
