@@ -7,4 +7,6 @@
 
 - Python
 
+  [Notes 2025-07-17](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9007%E2%80%9017)
+
 - Rust
