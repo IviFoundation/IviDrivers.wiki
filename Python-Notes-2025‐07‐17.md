@@ -1,12 +1,6 @@
 ## Agenda
 
-- Review process and form.
+- Milo will be out 7/24 (same as Joe)
+- Discuss the Distribution Package Naming - this must be in sync with the [How many IVI Python drivers in one distribution package](https://github.com/IviFoundation/IviDrivers/discussions/54)
 
-  - Milo will be out 7/24
-
-- Discuss the Discussion Items marked 'urgent'
-
-
-
-## Discussion
 
