@@ -9,6 +9,11 @@
  - Distribution package name composition https://github.com/IviFoundation/IviDrivers/discussions/67
  - Package Attestations or Binary Signing https://github.com/IviFoundation/IviDrivers/discussions/65
 
+Additional, more time-demanding:
+ - error_query() behavior: query all or just the last error https://github.com/IviFoundation/IviDrivers/discussions/61
+ - check_instrument_status() method https://github.com/IviFoundation/IviDrivers/discussions/62
+ - Accessing Repeated Capabilities elements https://github.com/IviFoundation/IviDrivers/discussions/56
+
 ## Discussion
 
 
