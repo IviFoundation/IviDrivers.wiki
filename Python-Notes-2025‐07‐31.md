@@ -1,6 +1,6 @@
 ## Agenda
 
-1. Review pull request changes
+1. Review the pull request https://github.com/IviFoundation/IviDrivers/pull/68
 
 2. Go through the discussions:
    - Specific classifier for the IVI Python Drivers https://github.com/IviFoundation/IviDrivers/discussions/58 
