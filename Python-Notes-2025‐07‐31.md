@@ -16,3 +16,4 @@
    - Accessing Repeated Capabilities elements https://github.com/IviFoundation/IviDrivers/discussions/56
 
 ## Discussion
+   - Driver Package Versioning Strategy - create PR https://github.com/IviFoundation/IviDrivers/discussions/64
