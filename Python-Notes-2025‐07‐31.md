@@ -16,7 +16,3 @@
    - Accessing Repeated Capabilities elements https://github.com/IviFoundation/IviDrivers/discussions/56
 
 ## Discussion
-
-
-
-### Issue discussions
