@@ -38,13 +38,13 @@ Do we use the discussion status?
 
 ACTION: Joe create a PR on typedef casing per discussion today.
 
-ACTION: Markus to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention.
+ACTION: Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention.
 
 ### Question about 2-functions per property (get/set) (related to typing)
 
 NI has drivers with 100s of properties.  They may want to get/set/reset/get with flags such as coerced or user.  They are worried about bloating the API.  grpc for remoting could get awkward.
 
-So, advantages to type safety with get/set (strong typing, editor command completion, extend property model in parallel with Python/.NET).  What about dynamic use cases, such as exporting to a file.
+So, advantages to type safety with get/set (strong typing, editor command completion, extend property model in parallel with OO languages such as Python/.NET).  What about dynamic use cases, such as exporting to a file.
 
 We do not see any limitation in the spec to having a driver also provide VXIp&p style get/set functions. That is, a generic ID based scheme. If/when we define class drivers will need to consider if the  ID based scheme is provided.
 
