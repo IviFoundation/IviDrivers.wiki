@@ -16,5 +16,6 @@
    - Accessing Repeated Capabilities elements https://github.com/IviFoundation/IviDrivers/discussions/56
 
 ## Discussion
+Create PR for #72 again separately for 2 discussion issues.
  - Separate PR / Discussion cannot be created within one branch - Github combines the commits into one PR. 
       Suggestion: One PR with multiple commits, one commit/discussion.
