@@ -1,9 +1,6 @@
 Agenda Items:
 
-- Review process and form, are things going OK?
-  - Status of distribution list and official invitation for these meetings (Joe's will expire next week)
-  - OK for Joe to change the branch name from Ansi-C to ANSI-C, it will break branches!!
-  - Strategy for combing out other issues and getting to closure
+- Review process and form
 
 - Discuss the Discussion Items marked 'urgent'
 
