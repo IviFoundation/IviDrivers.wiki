@@ -2,6 +2,8 @@ Agenda Items:
 
 - Review process and form
 
+- Action Items
+
 - Discuss the Discussion Items marked 'urgent'
 
   - ABI Compatibility
@@ -10,13 +12,24 @@ Agenda Items:
   - Shared Components
   - IVI-C and IVI-ANSI-C
 
-- Review other discussion items or spec
+-  
 
 ## Actions
 
-ACTION: Joe create a PR on typedef casing per discussion today.
+ACTION: Joe create a PR on typedef casing per discussion today.  NOT CLOSED.  Will re-format the table as noted in the PR.  Also discussion confirmed plan to use upper-case for typedefs and structs.
 
-ACTION: Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention.
+ACTION: Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention. (not available this week)
+
+ACTION: Brad - write up PR on enum approach and ABI.
+
+ACTION: Brad write up something on C name mangling
+
+ACTION: Joe will write-up prose for spec per the IVI-C / IVI ANSI-C Discussion item.
+
+ACTION: Joe - organize Discussion items, make sure we have status of each to track.
+
+ACTION: Everyone - please bring an Discussion items forward, and be prepared for spec first pass draft read-through next week.
+
 
 ## Discussion
 
@@ -29,3 +42,5 @@ ACTION: Marcos to review the definition of DRIVER_IDENTIFIER and start discussio
 5. Have a draft to move forward with.
 
 Regarding GitHub discussions and closing them: Will keep open to PR is merged, or group agrees to no-action.
+
+Went through the outstanding 4 discussion items.  Closed a couple and added action items to a couple.  Note action items recorded above.
