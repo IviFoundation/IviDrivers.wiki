@@ -4,8 +4,9 @@
    - https://github.com/IviFoundation/IviDrivers/pull/72
 
 2. Go through the discussions:
-   - Distribution package name composition https://github.com/IviFoundation/IviDrivers/discussions/67
    - Specific classifier for the IVI Python Drivers https://github.com/IviFoundation/IviDrivers/discussions/58 
+
+   - Distribution package name composition https://github.com/IviFoundation/IviDrivers/discussions/67
    - Supported instrument in the package meta-data https://github.com/IviFoundation/IviDrivers/discussions/60
    - Package Attestations or Binary Signing https://github.com/IviFoundation/IviDrivers/discussions/65
 
