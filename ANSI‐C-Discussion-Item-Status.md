@@ -28,11 +28,11 @@
 
   - Clarify IVI-C and IVI-ANSI-C <https://github.com/IviFoundation/IviDrivers/discussions/42>
 
-    - **Joe** working on a PR to add prose to intro explaining the two specs.
+    - **Joe** working on a PR to add prose to intro explaining the two specs. See PR #73: <https://github.com/IviFoundation/IviDrivers/pull/73>
 
   - Casing - especially typedef <https://github.com/IviFoundation/IviDrivers/discussions/71>
 
-    - **Joe** working on a PR to close per meeting 8/14
+    - **Joe** working on a PR to close per meeting 8/14. See PR #70: <https://github.com/IviFoundation/IviDrivers/pull/70>
 
   - ABI Compatibility <https://github.com/IviFoundation/IviDrivers/discussions/45>
 
