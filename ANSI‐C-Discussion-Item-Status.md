@@ -8,12 +8,6 @@
 
     - Some discussion - no conclusions
 
-  - ABI Compatibility <https://github.com/IviFoundation/IviDrivers/discussions/45>
-
-    - **Brad** working PR regarding enums
-
-    - **Brad** working on a second PR regarding C name mangling
-
   - What doc and debug provisions do we include <https://github.com/IviFoundation/IviDrivers/discussions/51>
 
     - Discussion seems to have concluded, someone needs to volunteer to do a PR on spec.
@@ -39,6 +33,13 @@
   - Casing - especially typedef <https://github.com/IviFoundation/IviDrivers/discussions/71>
 
     - **Joe** working on a PR to close per meeting 8/14
+
+  - ABI Compatibility <https://github.com/IviFoundation/IviDrivers/discussions/45>
+
+    - **Brad** working PR regarding enums
+
+    - **Brad** working on a second PR regarding C name mangling
+
 
 ## Agreed to postpone (should we close this?)
 
