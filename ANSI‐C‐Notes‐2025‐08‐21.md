@@ -38,7 +38,7 @@ Status:
 - See: <https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Discussion-Item-Status>
 - Need to complete item 1 (second pass through spec)
 
-Looking forward:
+Looking forward (2025-08-21):
  - 12 meetings including today before November face-face
  - If we scan draft and generate discussion items for about 2 weeks, leaves 10 weeks to work on technical items
  - Suggests strong draft for face-face
