@@ -13,6 +13,8 @@
 
   [Notes 2025-08-21](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C%E2%80%90Notes%E2%80%902025%E2%80%9008%E2%80%9021)
 
+  [Notes 2025-08-28](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Notes-2025%E2%80%908%E2%80%9028)
+
 - Python
 
   [Notes 2025-07-17](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9007%E2%80%9017)
