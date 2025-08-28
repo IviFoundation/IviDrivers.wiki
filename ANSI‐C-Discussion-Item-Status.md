@@ -24,6 +24,10 @@
 
     - Action not clearly required (?)
 
+  - Regarding casing of Driver Identifier: https://github.com/IviFoundation/IviDrivers/discussions/77
+
+  - Regarding deliverables to ship with driver: https://github.com/IviFoundation/IviDrivers/discussions/76
+
 ## Closure proposed
 
   - Clarify IVI-C and IVI-ANSI-C <https://github.com/IviFoundation/IviDrivers/discussions/42>
