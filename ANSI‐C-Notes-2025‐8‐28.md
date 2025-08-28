@@ -6,8 +6,6 @@ Agenda Items:
 
 - Action Items and PR Review
 
-- Keysight new topics
-
 - Spec review
 
 ## Actions
