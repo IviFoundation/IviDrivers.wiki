@@ -6,15 +6,15 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-|Client Allocated Memory #49 | Some discussion - no conclusions | https://github.com/IviFoundation/IviDrivers/discussions/49>|
-| What doc and debug provisions do we include |Discussion seems to have concluded, someone needs to volunteer to do a PR on spec. Tied into deliverables discussion.| <https://github.com/IviFoundation/IviDrivers/discussions/51>
-|Library Load Functions |Some discussion, need to draw to closure.| <https://github.com/IviFoundation/IviDrivers/discussions/50> |
-| String Encoding | Some discussion |<https://github.com/IviFoundation/IviDrivers/discussions/69> | 
-| Shared C/ANSI-C Source Code |Action not clearly required (?) - **Can we close?**| <https://github.com/IviFoundation/IviDrivers/discussions/47>|
-| Case of Driver Identifier||https://github.com/IviFoundation/IviDrivers/discussions/77|
-| Deliverables from driver|| https://github.com/IviFoundation/IviDrivers/discussions/76|
-| Error ranges and standard errors|| <https://github.com/IviFoundation/IviDrivers/discussions/80>|
-| Function names || <https://github.com/IviFoundation/IviDrivers/discussions/79>|
+|Client Allocated Memory #49 | Some discussion - no conclusions | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
+| What doc and debug provisions do we include |Discussion seems to have concluded, someone needs to volunteer to do a PR on spec. Tied into deliverables discussion.| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
+|Library Load Functions |Some discussion, need to draw to closure.| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
+| String Encoding | Some discussion |[69](https://github.com/IviFoundation/IviDrivers/discussions/69) | 
+| Shared C/ANSI-C Source Code |Action not clearly required (?) - **Can we close?**| [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
+| Case of Driver Identifier||[77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
+| Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
+| Error ranges and standard errors|| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
+| Function names || [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
 
 
 ## Closure proposed
