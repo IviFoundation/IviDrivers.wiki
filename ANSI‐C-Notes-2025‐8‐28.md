@@ -39,5 +39,8 @@ Looking forward (2025-08-21):
 
 ### PR Review
 
+Discussed the IVI-C/IVI-ANSI-C prose.  Made changes and agreed to merge and any future concerns can be raised later.  Looks good to us for now.
+
+Discussed section on enumerated types.  Agreed to changes, Joe to merge.
 
 ### Spec Review
