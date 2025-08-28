@@ -41,6 +41,15 @@ Looking forward (2025-08-21):
 
 Discussed the IVI-C/IVI-ANSI-C prose.  Made changes and agreed to merge and any future concerns can be raised later.  Looks good to us for now.
 
+
+
 Discussed section on enumerated types.  Agreed to changes, Joe to merge.
+
+Joe - create action item on function naming: JOE CREATE DISCUSSION ITEM -- Should should probably be titled something more like "function naming" and also include broader discussion especially re. use of things like nouns/verbs in the function name.
+
+Joe - look at creating prototypes for required functions and initializers
+
+Joe - start discussion on standard error ranges, and standard error returns.
+
 
 ### Spec Review
