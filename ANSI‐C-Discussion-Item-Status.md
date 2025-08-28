@@ -28,6 +28,10 @@
 
   - Regarding deliverables to ship with driver: https://github.com/IviFoundation/IviDrivers/discussions/76
 
+  - Regarding error ranges and standard errors: https://github.com/IviFoundation/IviDrivers/discussions/80
+
+  - Regarding function naming (hierarchy/nouns&verbs): https://github.com/IviFoundation/IviDrivers/discussions/79
+
 ## Closure proposed
 
   - Clarify IVI-C and IVI-ANSI-C <https://github.com/IviFoundation/IviDrivers/discussions/42>
