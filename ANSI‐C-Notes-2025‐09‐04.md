@@ -34,14 +34,21 @@ Status:
 Looking forward:
  - 10 meetings including today before November face-face
 
-
 ### PR Review
 
 
+### Discussion Items
 
-### Spec Review
+Status summary:
 
-Lots of details in the PR from this meeting, in addition:
-
-
-
+| Title | Comments | Status | Link |
+| ---- | --- | --- | ---|
+| Shared C/ANSI-C Source Code |Action not clearly required (?) | **Can we close 'No Action' **| [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
+| String Encoding | Some discussion.  Seems to be general agreement to recommend (not require) Unicode 8, which should play nice with SCPI instruments (ASCII).  Lean towards recommendation to avoid complicating PXI/AXIe instruments implemented in native Windows which may be Unicode 16.| **Can we do PR?** |[69](https://github.com/IviFoundation/IviDrivers/discussions/69) | 
+|Library Load Functions |Some discussion, need to draw to closure.| Discuss Sept 4 | [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
+|Client Allocated Memory #49 | Some discussion - no conclusions | Discuss Sept 4 | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
+| What doc and debug provisions do we include |Discussion seems to have concluded, someone needs to volunteer to do a PR on spec. Tied into deliverables discussion.| Combine with #76 | [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
+| Deliverables from driver||Discuss Sept 4| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
+| Case of Driver Identifier|| Mostly a matter of what "looks good".  Need some broad attention (off-line?)| [77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
+| Function names || Need proposal (?).  Current draft could be used if we agree to it.| [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
+| Error ranges and standard errors|| Technical Question needs resolution. | [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
