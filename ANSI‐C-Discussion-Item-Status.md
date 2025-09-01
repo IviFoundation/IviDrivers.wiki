@@ -1,6 +1,6 @@
 ## Action Items (no discussion created yet)
 
-  - **Marcos** to review the definition of DRIVER_IDENTIFIER and start discussion if needed.
+  - **Marcos** to review the definition of DRIVER_IDENTIFIER and start discussion if needed. Note that since this action item was created the prose has been updated to be explicit on the use of underscores with the appropriate productions.
 
 ## Active Discussion Items
 
