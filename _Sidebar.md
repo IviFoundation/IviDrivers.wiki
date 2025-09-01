@@ -11,11 +11,11 @@
 
   [Notes 2025-08-14](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Notes-2025%E2%80%9008%E2%80%9014)
 
-  [Notes 2025-09-04](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Notes-2025%E2%80%9009%E2%80%9004)
-
   [Notes 2025-08-21](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C%E2%80%90Notes%E2%80%902025%E2%80%9008%E2%80%9021)
 
   [Notes 2025-08-28](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Notes-2025%E2%80%908%E2%80%9028)
+
+  [Notes 2025-09-04](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C-Notes-2025%E2%80%9009%E2%80%9004)
 
 - Python
 
