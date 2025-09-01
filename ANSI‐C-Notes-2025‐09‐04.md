@@ -1,7 +1,5 @@
 Agenda:
 
-Agenda Items:
-
 - Status review
 
 - Action Items and PR Review
