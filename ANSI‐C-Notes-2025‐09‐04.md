@@ -43,7 +43,7 @@ Status summary:
 
 | Title | Comments | Status | Link |
 | ---- | --- | --- | ---|
-| Shared C/ANSI-C Source Code |Action not clearly required (?) | **Can we close 'No Action' **| [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
+| Shared C/ANSI-C Source Code |Action not clearly required (?) | **Can we close:** 'No Action' | [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
 | String Encoding | Some discussion.  Seems to be general agreement to recommend (not require) Unicode 8, which should play nice with SCPI instruments (ASCII).  Lean towards recommendation to avoid complicating PXI/AXIe instruments implemented in native Windows which may be Unicode 16.| **Can we do PR?** |[69](https://github.com/IviFoundation/IviDrivers/discussions/69) | 
 |Library Load Functions |Some discussion, need to draw to closure.| Discuss Sept 4 | [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 |Client Allocated Memory #49 | Some discussion - no conclusions | Discuss Sept 4 | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
