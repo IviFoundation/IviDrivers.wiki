@@ -17,3 +17,7 @@
 | Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
 | Collection Reference Property naming | Conclusion, need to create the PR | [57](https://github.com/IviFoundation/IviDrivers/discussions/57)|
 
+## Spec Check TODOs
+- replace all the IVI Driver Core Specification with hotlinks
+- substitutions, refer the IVI Driver Core: https://github.com/IviFoundation/IviDrivers/blob/Python/IviDriverCore/1.0/Spec/IviDriverCore.md#substitutions
+- Did the draft review up to the IVI-Python Distribution Packages Naming
