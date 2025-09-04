@@ -9,10 +9,13 @@ Agenda:
 ## Actions
 
 - Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention. (not available this week)
+    - Marcos reviewed, has some concern,posted to discussion #77.
 
 - Brad write up something on C name mangling
+     - Nothing new
 
 - Joe - look at creating prototypes for required functions and initializers
+     - Done, will look at PR today.
 
 - DONE Joe - start discussion on standard error ranges, and standard error returns.
 
