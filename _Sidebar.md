@@ -19,7 +19,7 @@
 
 - Python
   
-  [Discussion Item Status](https://github.com/IviFoundation/IviDrivers/wiki/Python%E2%80%90C-Discussion-Item-Status)
+  [Discussion Item Status](https://github.com/IviFoundation/IviDrivers/wiki/Python%E2%80%90-Discussion-Item-Status)
 
   [Notes 2025-07-17](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9007%E2%80%9017)
 
