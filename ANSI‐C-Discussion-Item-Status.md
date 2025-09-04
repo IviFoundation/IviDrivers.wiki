@@ -6,7 +6,6 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-| Shared C/ANSI-C Source Code |Action not clearly required (?) - **Can we close?**| [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
 |Client Allocated Memory #49 | Some discussion - no conclusions | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions |Some discussion, need to draw to closure.| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | What doc and debug provisions do we include |Discussion seems to have concluded, someone needs to volunteer to do a PR on spec. Tied into deliverables discussion.| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
@@ -23,7 +22,13 @@
   - ABI Compatibility <https://github.com/IviFoundation/IviDrivers/discussions/45>
     - **Brad** working on a second PR regarding C name mangling
 
-  - IVI-C and IVI-ANSI-C 
+## Closed
+
+| Title | Discussion | Link |
+| ----  | ---        | ---|
+| IVI-C and IVI-ANSI-C  | Closed 2025-08 | XX|
+| Shared C/ANSI-C Source Code |Closed 2025-09-04 after brief discussion| [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|
+
 
 ## Agreed to postpone (should we close this?)
 
