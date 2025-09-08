@@ -34,6 +34,7 @@ Looking forward:
 
   - PR #81 Rewrite of required functions (including the new prototypes)
   - PR #84 Just choose encoding scheme (or create action items to research)
+  - PR #85 Prohibit underscores in Driver ID <https://github.com/IviFoundation/IviDrivers/pull/85>
 
 ### Discussion Items
 
