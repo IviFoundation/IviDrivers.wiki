@@ -43,7 +43,7 @@ Status summary:
 | Title | Comments | Status | Link |
 | ---- | --- | --- | ---|
 | Shared C/ANSI-C Source Code |Action not clearly required (?) | **Can we close:** 'No Action' | [47](https://github.com/IviFoundation/IviDrivers/discussions/47)|PR sans content ready to go. Just need to choose. |[69](https://github.com/IviFoundation/IviDrivers/discussions/69) | 
-| Case of Driver Identifier| Discussion item seems to agree to match case of where it is used.  Discussion pointed out the need to prohibit underscores in Driver Identifiers. | This is use in current draft, can we just close this?  | [77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
+| Case of Driver Identifier| Discussion item seems to agree to match case of where it is used.  Discussion pointed out the need to prohibit underscores in Driver Identifiers. | This is use in current draft, can we just close this? Along with PR #85  | [77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
 | Function names | | If no discussion, close discussion item and go with Current draft.| [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
 |Client Allocated Memory #49 | Some discussion - proposal in Discussion Item. | Discuss Sept 11 | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions |Some discussion, need to draw to closure.| Discuss Sept 11? | [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
