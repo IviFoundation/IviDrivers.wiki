@@ -1,6 +1,6 @@
-## Agenda:
+## ## Agenda:
 
-- PR #87 Review
+- PR #86 Review
 
 - Spec Review, continue with chapter IVI-Python Distribution Packages Naming
 
