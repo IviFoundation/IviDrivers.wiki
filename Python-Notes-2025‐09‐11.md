@@ -2,11 +2,11 @@
 
 - PR #86 Review
 
-- Spec Review, continue with chapter IVI-Python Distribution Packages Naming
-
 - Discussion error_query() 
 
 - Discussion check_instrument_status()
+
+- Spec Review, continue with chapter IVI-Python Distribution Packages Naming
 
 ## Active Discussion Items
 
