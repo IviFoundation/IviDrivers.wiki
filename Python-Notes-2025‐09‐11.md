@@ -13,7 +13,7 @@
 | Accessing Repeated Capabilities | Lot of discussion - no conclusion | [56](https://github.com/IviFoundation/IviDrivers/discussions/56)|
 | check_instrument_status() method |  Some discussion - no conclusion | [62](https://github.com/IviFoundation/IviDrivers/discussions/62)|
 | Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
-| Collection Reference Property naming | Conclusion, need to create the PR | [57](https://github.com/IviFoundation/IviDrivers/discussions/57)|
+| Collection Reference Property naming | Conclusion, PR #86  | [57](https://github.com/IviFoundation/IviDrivers/discussions/57)|
 
 ## Spec Check TODO
 
