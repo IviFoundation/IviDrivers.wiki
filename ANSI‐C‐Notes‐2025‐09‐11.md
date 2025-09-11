@@ -8,13 +8,15 @@ Agenda:
 
 ## Actions
 
-- Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention. (not available this week)
-    - Marcos reviewed, has some concern,posted to discussion #77.
+- DONE Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention. (not available this week)
+    - Marcos reviewed, has some concern, posted to discussion #77.
 
-- Brad write up something on C name mangling
+- DONE Brad write up something on C name mangling
      - Nothing new
 
 ## Discussion
+
+Reminder to everyone to review the first 3 discussion items listed below, we will discuss as needed this week, and close if quiet for another week.
 
 ### Status and Process reminder
 
@@ -28,7 +30,7 @@ Status:
 - Completed a pass through the document, so focusing on Discussion Items
 
 Looking forward:
- - 10 meetings including today before November face-face
+ - 9 meetings including today before November face-face
 
 ### PR Review
 
