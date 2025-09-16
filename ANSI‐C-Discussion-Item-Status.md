@@ -8,7 +8,7 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-| ABI Compatibility | Discussion largely concluded, Brad will do a PR (#74)  | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
+| ABI Compatibility | Discussion largely concluded, Brad will do a PR (#74, #87)  | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
 |Client Allocated Memory #49 | Some discussion - near conclusions | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions |Some discussion, need to draw to closure.| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | What doc and debug provisions do we include |Discussion seems to have concluded, someone needs to volunteer to do a PR on spec. Tied into deliverables discussion.| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
