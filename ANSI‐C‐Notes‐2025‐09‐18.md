@@ -40,3 +40,13 @@ Looking forward:
   - PR #87 Prose on ABI compat, name mangling, enums
 
 ### Discussion Notes
+
+During discussion of PR on functions two items came up:
+
+1. Should we use the full client allocated memory protocol for all returned strings in this API, or perhaps dictate a size?
+
+2. Marcos is going to start a discussion regarding a possible change to the error message function.  May want two different semantics - 1) to look up the error message for an error code 2) get the message (with contextual information) for the most recent error.  This latter behavior needs to consider how to clear the old errors.
+
+3. (action for Joe) - Regarding stable ABI PR, and the statements about C++ implementation and C++ source:  seems reasonable, accepted the PR, but Joe will start a discussion and check with Keysight marketing about implications of C++ source satisfying the source code requirement for SCPI devices.   We all agree that implementing in C++ is certainly find if only binary files are distributed as long as they are callable from C99, and are suitably tested.  Brad will update.  Note the nomenclature, we don't talk about binary drivers, we talk about "if source code is required....".
+
+
