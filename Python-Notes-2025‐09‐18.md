@@ -23,3 +23,4 @@
 
 ## Other actions
 - create PR on Discussion point #61
+- create PR on Discussion point #62
