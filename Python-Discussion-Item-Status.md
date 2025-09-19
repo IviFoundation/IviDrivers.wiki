@@ -3,9 +3,8 @@
 | Title | Discussion | Link |
 | ----  | ---        | ---|
 | Distribution package name composition | Some discussion - no conclusion | [67](https://github.com/IviFoundation/IviDrivers/discussions/67)|
-| error_query() behaviour | Some discussion - no conclusion | [61](https://github.com/IviFoundation/IviDrivers/discussions/61)
+| error_query() behaviour | Conclusion reached - created PR #93 | [61](https://github.com/IviFoundation/IviDrivers/discussions/61)
 | Accessing Repeated Capabilities | Lot of discussion - no conclusion | [56](https://github.com/IviFoundation/IviDrivers/discussions/56)|
-| check_instrument_status() method |  Some discussion - no conclusion | [62](https://github.com/IviFoundation/IviDrivers/discussions/62)|
+| check_instrument_status() method |  Conclusion reached - created PR #94 | [62](https://github.com/IviFoundation/IviDrivers/discussions/62)|
 | Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
-| Collection Reference Property naming | Conclusion, need to create the PR | [57](https://github.com/IviFoundation/IviDrivers/discussions/57)|
 
