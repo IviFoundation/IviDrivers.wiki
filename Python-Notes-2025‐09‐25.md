@@ -2,7 +2,7 @@
 
 - PR #93 Review
 - PR #94 Review
-
+- Discussion: Accessing Repeated Capabilities elements #56
 
 - Spec Review, continue with chapter IVI-Python Distribution Packages Naming
 
