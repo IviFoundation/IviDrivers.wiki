@@ -6,7 +6,6 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-| ABI Compatibility | Expect to close with Brad's PR today   | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
 |Client Allocated Memory #49 | Today will try to summarize exactly the spec content, so someone can start a PR, no substantial differences of opinion. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
@@ -31,6 +30,7 @@
 | String Encoding | Closed 9/11|[69](https://github.com/IviFoundation/IviDrivers/discussions/69) | 
 | Case of Driver Identifier| Closed 9/11|[77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
 | Function names || [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
+| ABI Compatibility | Expect to close with Brad's PR today   | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
 
 ## Agreed to postpone (should we close this?)
 
