@@ -21,6 +21,8 @@
 
   [Notes 2025-09-18](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C%E2%80%90Notes%E2%80%902025%E2%80%9009%E2%80%9018)
 
+  [Notes 2025-09-25](https://github.com/IviFoundation/IviDrivers/wiki/ANSI%E2%80%90C%E2%80%90Notes%E2%80%902025%E2%80%9009%E2%80%9025)
+
 - Python
   
   [Discussion Item Status](https://github.com/IviFoundation/IviDrivers/wiki/Python-Discussion-Item-Status)
