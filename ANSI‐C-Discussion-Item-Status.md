@@ -6,7 +6,7 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-|Client Allocated Memory #49 | Today will try to summarize exactly the spec content, so someone can start a PR, no substantial differences of opinion. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
+|Client Allocated Memory #49 | On 9/25 further explored the problem. Encouraging everyone to prototype and think about best customer solution. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
 | Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
