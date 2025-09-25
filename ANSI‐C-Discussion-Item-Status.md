@@ -13,7 +13,8 @@
 | Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
 | Function names || [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
 | Error ranges and standard errors|| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
-
+| Updates to error message query functions, especially to make them stateful | *new* |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
+| What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?|  *new* |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
 
 
 
