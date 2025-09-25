@@ -8,9 +8,6 @@ Agenda:
 
 ## Actions
 
-- DONE Marcos to review the definition of DRIVER_IDENTIFIER and start discussion if it needs attention. (not available this week)
-    - Marcos reviewed, has some concern, posted to discussion #77.
-
 - DONE Brad write up something on C name mangling
      - See PR 87: <https://github.com/IviFoundation/IviDrivers/pull/87>
 
@@ -18,6 +15,7 @@ Agenda:
 
 ## Discussion
 
+Notes made in Discussion items and PRs
 
 
 ### Status and Process reminder
