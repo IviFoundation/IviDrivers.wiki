@@ -1,0 +1,19 @@
+## ## Agenda:
+
+- Discussion: Accessing Repeated Capabilities elements #56
+
+- Spec Review, continue with chapter IVI-Python Distribution Packages Naming
+
+## Active Discussion Items
+
+| Title | Discussion | Link |
+| ----  | ---        | ---|
+| Distribution package name composition | Some discussion - no conclusion | [67](https://github.com/IviFoundation/IviDrivers/discussions/67)|
+| Accessing Repeated Capabilities | Lot of discussion - conclusion, create PR | [56](https://github.com/IviFoundation/IviDrivers/discussions/56)|
+| Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
+
+
+## Spec Check TODO
+
+## Other actions
+Create PR for Discussion #56
