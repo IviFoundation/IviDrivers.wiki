@@ -1,6 +1,6 @@
 ## ## Agenda:
 
-- Review #PR #96 Accessing Repeated Capabilities
+- Review #PR #96 Accessing repeated capabilities
 
 - Distribution package name composition discussion
 
