@@ -9,7 +9,7 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-| Distribution package name composition | Some discussion, nearing to conclusion | [67](https://github.com/IviFoundation/IviDrivers/discussions/67)|
+| Distribution package name composition | Good discussion, nearing to conclusion | [67](https://github.com/IviFoundation/IviDrivers/discussions/67)|
 | Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
 
 
