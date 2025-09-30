@@ -8,7 +8,6 @@
 | ----  | ---        | ---|
 |Client Allocated Memory #49 | On 9/25 further explored the problem. Encouraging everyone to prototype and think about best customer solution. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
-| What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)
 | Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
 | Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
 | Updates to error message query functions, especially to make them stateful | *new* |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
