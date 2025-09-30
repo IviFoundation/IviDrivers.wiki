@@ -9,7 +9,6 @@
 |Client Allocated Memory #49 | On 9/25 further explored the problem. Encouraging everyone to prototype and think about best customer solution. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
-| Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
 | Updates to error message query functions, especially to make them stateful | *new* |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
 | What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?|  *new* |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
 | How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | *new* | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
@@ -31,6 +30,7 @@
 | Case of Driver Identifier| Closed 9/11|[77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
 | Function names || [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
 | ABI Compatibility | Expect to close with Brad's PR today   | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
+| Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
 
 ## Agreed to postpone (should we close this?)
 
