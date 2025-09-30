@@ -30,6 +30,7 @@
 | Case of Driver Identifier| Closed 9/11|[77](https://github.com/IviFoundation/IviDrivers/discussions/77)|
 | Function names || [79](https://github.com/IviFoundation/IviDrivers/discussions/79)|
 | ABI Compatibility | Expect to close with Brad's PR today   | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
+| What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)|
 | Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
 
 ## Agreed to postpone (should we close this?)
