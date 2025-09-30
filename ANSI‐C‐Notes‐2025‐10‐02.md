@@ -6,18 +6,6 @@ Agenda:
 
 - Discussion Item Review
 
-## Actions
-
-- DONE Brad write up something on C name mangling
-     - See PR 87: <https://github.com/IviFoundation/IviDrivers/pull/87>
-
-- ALL: Reminder to everyone to review discussion items: (47, 69, 77)
-
-## Discussion
-
-Notes made in Discussion items and PRs
-
-
 ### Status and Process reminder
 
 1. Make a pass through the draft and identify (or close if they are easy) items for discussion items.
