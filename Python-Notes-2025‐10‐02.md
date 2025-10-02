@@ -17,5 +17,7 @@
 
 ## Spec Check TODO
 
+Correct Ivi Core Links to the main branch.
+
 ## Other actions
 
