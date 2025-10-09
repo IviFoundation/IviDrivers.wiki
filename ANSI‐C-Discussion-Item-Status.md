@@ -17,8 +17,7 @@
 
 ## Closure proposed
 
-  - ABI Compatibility <https://github.com/IviFoundation/IviDrivers/discussions/45>
-    - **Brad** working on a second PR regarding C name mangling
+* Joe to write a PR for #95 on DriverIdentifier
 
 ## Closed
 
