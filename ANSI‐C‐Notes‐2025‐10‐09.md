@@ -5,6 +5,9 @@ Agenda:
 - Action Items and PR Review
 
 - Discussion Item Review
+  - #95 regarding symbol prefix
+  - #91 regarding Compiler requirements (need to have shared view of requirements!)
+
 
 ### Status and Process reminder
 
