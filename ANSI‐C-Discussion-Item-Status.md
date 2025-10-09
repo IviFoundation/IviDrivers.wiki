@@ -11,7 +11,7 @@
 | Deliverables from driver|| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
 | Updates to error message query functions, especially to make them stateful | *new* |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
 | What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?|  *new* |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
-| How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | *new* | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
+| How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | ON 10/2 decided to use `<component_supplier>+<instrument mfg>`.  Need final decision on possible separator. If both are the same, only include it once. | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
 
 
 
