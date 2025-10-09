@@ -12,6 +12,10 @@
 
 ## Spec Check TODO
 
+Correct all the substitutions: Use the following format: *\<driver_identifier\>*
 
 ## Other actions
+
+Joe will create a PR for the chapter Driver Identifier Composition
+
 
