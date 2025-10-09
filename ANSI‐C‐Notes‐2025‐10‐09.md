@@ -7,6 +7,7 @@ Agenda:
 - Discussion Item Review
   - #95 regarding symbol prefix
   - #91 regarding Compiler requirements (need to have shared view of requirements!)
+  - #49 Regarding Client allocation of memory
 
 
 ### Status and Process reminder
@@ -21,7 +22,7 @@ Status:
 - Completed a pass through the document, so focusing on Discussion Items
 
 Looking forward:
- - 5 meetings including today before November face-face
+ - 4 meetings including today before November face-face
 
 ### PR Review
 
