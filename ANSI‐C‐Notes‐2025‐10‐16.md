@@ -5,9 +5,12 @@ Agenda:
 - Action Items and PR Review
 
 - Discussion Item Review
-  - #95 regarding symbol prefix
-  - #91 regarding Compiler requirements (need to have shared view of requirements!)
-  - #49 Regarding Client allocation of memory
+
+  1. [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
+Should close w/ PR #101
+  2. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) there is a proposal, try to close on approach today so we can write-up for next week.
+  3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) need to discuss. Try for consensus today.
+  4. This leaves compiler questions. #91 and #76.  Start with a discussion of [91](https://github.com/IviFoundation/IviDrivers/discussions/91), determine next steps.
 
 
 ### Status and Process reminder
@@ -26,14 +29,15 @@ Looking forward:
 
 ### PR Review
 
-**None**
+PR [#101](https://github.com/IviFoundation/IviDrivers/pull/101), update Driver Identifier for different driver vendor and instrument vendor, also corrects typos/formatting errors. Note that 102 was created in error and has been closed.
 
 ### Actions
 
 * Marcos/Brad - Do a PR on Library Load functions.  Should be optional - they will propose using either observation or prose making them optional.
 
+* ACTION - Joe need to fix the formatting of \<Driver Identifier\> -- Included in PR [#101](https://github.com/IviFoundation/IviDrivers/pull/101)
+
 * All - think about client allocated memory protocol, need for special cases for strings, please provide source code.
 
 ### Discussion
 
-* ACTION - Joe need to fix the formatting of \<Driver Idetifier\>
