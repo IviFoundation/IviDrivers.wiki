@@ -41,3 +41,9 @@ PR [#101](https://github.com/IviFoundation/IviDrivers/pull/101), update Driver I
 
 ### Discussion
 
+#### Locking functions
+
+Should IVI-ANSI-C require a lock function.  Makes logical sense, customers can just use a mutex. We will not put this in the driver.
+
+
+
