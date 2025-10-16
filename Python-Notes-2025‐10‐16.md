@@ -14,6 +14,6 @@
 
 ## Spec Check TODO
 
+Correct all the substitutions: Use the following format: <driver_identifier>
 
 ## Other actions
-
