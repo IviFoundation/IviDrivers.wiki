@@ -16,4 +16,12 @@
 
 Correct all the substitutions: Use the following format: <driver_identifier>
 
+Check if the <DriverIdentifier> substitution is used, and maybe remove it.
+
+#link - placeholders, will be corrected later.
+
+Replace '  ' with ' ' in the spec.
+
 ## Other actions
+
+Review ended at the BNF block of the PR#100
