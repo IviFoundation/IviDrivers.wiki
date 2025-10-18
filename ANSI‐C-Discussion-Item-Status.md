@@ -11,7 +11,7 @@
 | Deliverables from driver| Can't really make much progress till be close on compiler requirements (91)| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
 | Updates to error message query functions, especially to make them stateful | Active discussion |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
 | What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?|  Coupled to #76, start here... |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
-| How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | PR #101 | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
+
 
 ## Closure proposed
 
@@ -29,6 +29,7 @@
 | ABI Compatibility | Expect to close with Brad's PR today   | [45](https://github.com/IviFoundation/IviDrivers/discussions/45)|
 | What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)|
 | Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
+| How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | PR #101 | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
 
 ## Agreed to postpone (should we close this?)
 
