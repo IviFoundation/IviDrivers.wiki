@@ -6,10 +6,10 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-|Client Allocated Memory #49 | On 9/25 further explored the problem. Encouraging everyone to prototype and think about best customer solution. | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
+|Client Allocated Memory #49 | PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
 |Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
 | Deliverables from driver| Can't really make much progress till be close on compiler requirements (91)| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
-| Updates to error message query functions, especially to make them stateful | Active discussion |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
+| Updates to error message query functions, especially to make them stateful | Both PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) and [#103](https://github.com/IviFoundation/IviDrivers/pull/103) address this. please review #104 since is layers on 103 |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
 | What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?|  Coupled to #76, start here... |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
 
 
