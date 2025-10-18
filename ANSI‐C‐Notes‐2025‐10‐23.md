@@ -1,0 +1,40 @@
+Agenda:
+
+- Status review
+
+- Action Items and PR Review
+
+  - PR #104 which includes error functions and Data Transfer Protocol
+
+- Discussion Item Review
+
+  2. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) Close with PR above?
+  3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) Close with PR above?
+  4. This leaves compiler questions. #91 and #76.  Start with a discussion of [91](https://github.com/IviFoundation/IviDrivers/discussions/91), determine next steps.
+
+### Status and Process reminder
+
+1. Make a pass through the draft and identify (or close if they are easy) items for discussion items.
+2. Work to closure on discussion items on-line and during meetings.  Incorporate in draft using PRs.
+***3. Second spec review, add new items as needed (go to 2).***
+4. Propose spec to Technical Committee.
+
+Status:
+
+- Almost closed on discussion items. Need to finalize 91/76 re. deliverables.
+
+Looking forward:
+ - 3 meetings including today before November face-face
+ - Plan spec review for face-face
+
+### PR Review
+
+ - PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) This is error functions and Data Structure Protocol
+
+### Actions
+
+* Marcos/Brad - Do a PR on Library Load functions.  Should be optional - they will propose using either observation or prose making them optional.
+
+### Discussion
+
+
