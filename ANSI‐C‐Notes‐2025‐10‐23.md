@@ -16,7 +16,9 @@ Agenda:
 
 1. Make a pass through the draft and identify (or close if they are easy) items for discussion items.
 2. Work to closure on discussion items on-line and during meetings.  Incorporate in draft using PRs.
-***3. Second spec review, add new items as needed (go to 2).***
+
+  ***3. Second spec review, add new items as needed (go to 2).***
+
 4. Propose spec to Technical Committee.
 
 Status:
