@@ -4,7 +4,7 @@ Agenda:
 
 - Action Items and PR Review
 
-  - PR #104 which includes error functions and Data Transfer Protocol
+  - PR #104 which includes error functions, error queue function and the Data Transfer Protocol
 
 - Discussion Item Review
 
