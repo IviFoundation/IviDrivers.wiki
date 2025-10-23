@@ -55,4 +55,6 @@
 
   [Notes 2025-10-16](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9010%E2%80%9016)
 
+  [Notes 2025-10-23](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9010%E2%80%9023)
+
 - Rust
