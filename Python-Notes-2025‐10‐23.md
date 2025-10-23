@@ -1,6 +1,6 @@
 ## Agenda
 
-- Continue with review [PR#100](https://github.com/IviFoundation/IviDrivers/pull/100), continue with the first BNF block
+- Continue with review [PR#100](https://github.com/IviFoundation/IviDrivers/pull/100), continue with the Driver Identifier and Driver Class Name Composition -> Examples
 - Spec Review, continue with chapter **IVI-Python Driver Classes**
 
 ## Active Discussion Items
