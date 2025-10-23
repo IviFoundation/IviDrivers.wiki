@@ -2,7 +2,7 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-| Accessing Repeated Capabilities | Lot of discussion - conclusion, PR created | [56](https://github.com/IviFoundation/IviDrivers/discussions/56)|
-| Distribution package name composition | Good discussion, nearing to conclusion | [67](https://github.com/IviFoundation/IviDrivers/discussions/67)|
 | Specific classifier for the IVI Python Drivers | Waiting for 3rd party response | [58](https://github.com/IviFoundation/IviDrivers/discussions/58)|
+| Distribution plan for common interface | Initial response, needs group discussion | [105](https://github.com/IviFoundation/IviDrivers/discussions/105)|
+| Consistency of hierarchy and naming between IVI-Python and IVI.NET | Initial response, needs group discussion | [106](https://github.com/IviFoundation/IviDrivers/discussions/106)|
 
