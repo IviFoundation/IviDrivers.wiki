@@ -5,12 +5,13 @@ Agenda:
 - Action Items and PR Review
 
   - PR #104 which includes error functions, error queue function and the Data Transfer Protocol
+  - PR #108 updates wording per simplified deliverable plan
 
 - Discussion Item Review
 
   2. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) Close with PR above?
   3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) Close with PR above?
-  4. This leaves compiler questions. #91 and #76.  Start with a discussion of [91](https://github.com/IviFoundation/IviDrivers/discussions/91), determine next steps.
+  4. 91 & 76 discussions on compiler addressed here: [108](https://github.com/IviFoundation/IviDrivers/pull/108)
 
 ### Status and Process reminder
 
@@ -32,6 +33,7 @@ Looking forward:
 ### PR Review
 
  - PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) This is error functions and Data Structure Protocol
+ - PR [108](https://github.com/IviFoundation/IviDrivers/pull/108) requires some discussion, verify alignment.
 
 ### Actions
 
