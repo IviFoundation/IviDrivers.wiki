@@ -21,3 +21,5 @@
 Check if the <DriverIdentifier> substitution is used, and maybe remove it.
 
 ## Other actions
+
+Consider the historical agreement on the name where the DriverVendor was a suffix. Real-world example: [agu2741ni](https://sine.ni.com/apps/utf8/niid_web_display.download_page?p_id_guid=5E1BEEA3ACFB5E05E0440003BA7CCD71)
