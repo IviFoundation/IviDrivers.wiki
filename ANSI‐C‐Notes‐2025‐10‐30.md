@@ -7,8 +7,8 @@
 
 - Discussion Item Review
 
-  2. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) Close with PR above?
-  3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) Close with PR above?
+  1. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) Close with PR104 above?
+  3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) Close with PR104 above?
   4. 91 & 76 discussions on compiler addressed here: [108](https://github.com/IviFoundation/IviDrivers/pull/108)
   5. Have PR with copy editing throughout doc (#110).  Should be merged into PR 104.  PR 108 will need to be manually merged.
 
