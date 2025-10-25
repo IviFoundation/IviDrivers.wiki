@@ -14,10 +14,6 @@
 | <NO DISCUSSION ITEM> Copy Editing | [PR#110](https://github.com/IviFoundation/IviDrivers/pull/110) prefer to merge into #104 ||
 
 
-## Closure proposed
-
-* Joe to write a PR for #95 on DriverIdentifier
-
 ## Closed
 
 | Title | Discussion | Link |
