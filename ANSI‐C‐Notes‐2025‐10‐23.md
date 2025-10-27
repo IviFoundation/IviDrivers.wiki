@@ -9,9 +9,11 @@ Agenda:
 
 - Discussion Item Review
 
+  1. Update on naming research from Gabe/Nitin
   2. [49](https://github.com/IviFoundation/IviDrivers/discussions/49) Close with PR above?
   3. [90](https://github.com/IviFoundation/IviDrivers/discussions/90) Close with PR above?
   4. 91 & 76 discussions on compiler addressed here: [108](https://github.com/IviFoundation/IviDrivers/pull/108)
+  5. Next steps and editorial review process (copy editing)
 
 ### Status and Process reminder
 
