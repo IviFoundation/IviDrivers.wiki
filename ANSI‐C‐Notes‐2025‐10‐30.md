@@ -40,3 +40,20 @@ Looking forward:
 * Marcos/Brad - Do a PR on Library Load functions.  Should be optional - they will propose using either observation or prose making them optional.
 
 ### Discussion
+
+Discussed, made updates, and approved PR 108 and 110.  With the exception that Joe needs to update the function names in required IVI Functions to Pascal Case Driver Identifier.
+
+Actions:
+- Brad still to look into package managers and possible file organization
+- Joe to verify that  IVI-C returns empty string for "No Error"
+- Joe to merge 108/110
+- Joe to update hyperlinks to point to appropriate section in the Core document where possible -- more readable online.
+
+
+Next Steps:
+  - We should have a cleaned up version with merges complete by COB today.  Encourage everyone to review the clean copy, try to consume as a whole since we need to verify the flow and completeness.
+    - People noting copy-edit changes are should go ahead and create PR, or they can save a limited number for the Munich meeting.
+    - Any PRs should ideally be done before next Thursday so we have as a good a copy as we can for review in Munich.
+  - We plan a detailed end-end read-through at the face-face meeting in Munich.
+
+
