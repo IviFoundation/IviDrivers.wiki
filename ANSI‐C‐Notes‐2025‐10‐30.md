@@ -48,6 +48,7 @@ Actions:
 - Joe to verify that  IVI-C returns empty string for "No Error"
 - Joe to merge 108/110
 - Joe to update hyperlinks to point to appropriate section in the Core document where possible -- more readable online.
+- Joe to generate a PR to put the driver vendor at end of DriverIdentifier
 
 
 Next Steps:
