@@ -6,12 +6,7 @@
 
 | Title | Discussion | Link |
 | ----  | ---        | ---|
-|Client Allocated Memory #49 | PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
-|Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
-| Deliverables from driver| [#PR108](https://github.com/IviFoundation/IviDrivers/pull/108)| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
-| Updates to error message query functions, especially to make them stateful | Both PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) and [#103](https://github.com/IviFoundation/IviDrivers/pull/103) address this. please review #104 since is layers on 103 |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
-| What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?| [#PR108](https://github.com/IviFoundation/IviDrivers/pull/108)  |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
-| <NO DISCUSSION ITEM> Copy Editing | [PR#110](https://github.com/IviFoundation/IviDrivers/pull/110) prefer to merge into #104 ||
+
 
 
 ## Closed
@@ -27,6 +22,12 @@
 | What doc and debug provisions do we include | Consolidate into 76 and close (Joe will do that)| [51](https://github.com/IviFoundation/IviDrivers/discussions/51)|
 | Error ranges and standard errors| Agreed to content, may not require a change, Joe to verify (9/25)| [80](https://github.com/IviFoundation/IviDrivers/discussions/80)|
 | How do we generate the unique symbol prefix? (instrument vendor or driver vendor) | PR #101 | [95](https://github.com/IviFoundation/IviDrivers/discussions/95)
+|Client Allocated Memory #49 | PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) | [49](https://github.com/IviFoundation/IviDrivers/discussions/49)|
+|Library Load Functions | Decided, Marcos/Brad will do a PR (as of 9/25)| [50](https://github.com/IviFoundation/IviDrivers/discussions/50) |
+| Deliverables from driver| [#PR108](https://github.com/IviFoundation/IviDrivers/pull/108)| [76](https://github.com/IviFoundation/IviDrivers/discussions/76)|
+| Updates to error message query functions, especially to make them stateful | Both PR [#104](https://github.com/IviFoundation/IviDrivers/pull/104) and [#103](https://github.com/IviFoundation/IviDrivers/pull/103) address this. please review #104 since is layers on 103 |[90](https://github.com/IviFoundation/IviDrivers/discussions/90)
+| What compilers (esp C++) do we support and test with for clients, and what are our source code requirements?| [#PR108](https://github.com/IviFoundation/IviDrivers/pull/108)  |[91](https://github.com/IviFoundation/IviDrivers/discussions/91)
+| <NO DISCUSSION ITEM> Copy Editing | [PR#110](https://github.com/IviFoundation/IviDrivers/pull/110) prefer to merge into #104 ||
 
 ## Agreed to postpone (should we close this?)
 
