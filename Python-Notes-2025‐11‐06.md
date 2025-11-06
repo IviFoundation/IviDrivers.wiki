@@ -15,9 +15,13 @@
 - Correct substitutions: Use the following format: <driver_identifier>
 - Correct #link - placeholders
 - Replace '  ' (two spaces) with ' ' (one space)
+- Keep one empty line after each chapter name.
 
 ## Spec Check TODO
 
 Check if the <DriverIdentifier> substitution is used, and maybe remove it.
 
+Continue with the PR #116 review on line 390.
+
 ## Other actions
+
