@@ -1,7 +1,7 @@
 ### Agenda
 
-- Status review
-- Action Items and PR Review
+- Status review and update
+- Full spec review
 
 ### Process
 
@@ -18,9 +18,6 @@
 2. Joe remove double spaces redundant/missing backslashes, check md lint again, OK to merge those "invisible changes"
 3. Need to discuss Windows requirement -- Driver Working Group??
 
-### Agenda
-
-- do a carefully read-through of the spec.   If no issues, forward to TC for the 45 day review.  If they are issues, we will carry into Thursday meeting or try to resolve next week.
 
 #### Status/Discussion
 
