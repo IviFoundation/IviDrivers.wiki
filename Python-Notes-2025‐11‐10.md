@@ -22,7 +22,9 @@
 ## Spec Check TODO
 
 Check if the <DriverIdentifier> substitution is used, and maybe remove it.
-
+Unify APIs -> API
+API -> methods when referring to individual methods.
+Create a discussion on allowing *.rst / *.md files
 
 
 ## Other actions
