@@ -13,7 +13,7 @@
 
 - [CLARIFY THE FORMAT] Correct substitutions: Use the following format: <driver_identifier>
 - [INCOMPLETE] Correct #link - placeholders, one still missing: [IVI Website VPP-9 registration page](#link)
-- Unify APIs -> API. API -> methods when referring to individual methods. Check the chapter *Base IVI-Python API*
+- [INCOMPLETE] Unify APIs -> API. API -> methods when referring to individual methods. Check the chapter *Base IVI-Python API*
 - Check if the *\<DriverIdentifier\>* substitution is used, and maybe remove it.
 
 ## Done
