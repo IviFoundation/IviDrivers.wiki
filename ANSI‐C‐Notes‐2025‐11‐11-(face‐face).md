@@ -14,7 +14,7 @@
 
 ### Action Items
 
-1. Joe merge PRs discussed today: 113, 115
+1. Joe merge PRs discussed Nov 6: 113, 115
 2. Joe remove double spaces redundant/missing backslashes, check md lint again, OK to merge those "invisible changes"
 3. Need to discuss Windows requirement -- Driver Working Group??
 
