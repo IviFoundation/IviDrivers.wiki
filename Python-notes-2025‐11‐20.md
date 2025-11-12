@@ -1,7 +1,9 @@
 ## Agenda
 
 - Review PR123 [Vendor as suffix](https://github.com/IviFoundation/IviDrivers/pull/123)
-- [Discussion #106 Common code](https://github.com/IviFoundation/IviDrivers/discussions/106)
+- [Discussion #119 md vs *reST](https://github.com/IviFoundation/IviDrivers/discussions/119)
+- [Discussion #106 Consistency of hierarchy and naming between IVI-ANSI-C ad IVI-Python](https://github.com/IviFoundation/IviDrivers/discussions/106)
+- [Discussion #105 Distribution plan for common interface](https://github.com/IviFoundation/IviDrivers/discussions/105)
 
 ## Active Discussion Items
 
