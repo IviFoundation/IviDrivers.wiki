@@ -1,7 +1,7 @@
 ## Agenda
 
 - Review PR123 [Vendor as suffix](https://github.com/IviFoundation/IviDrivers/pull/123)
-- [Discussion 106 Common code](https://github.com/IviFoundation/IviDrivers/discussions/106).
+- [Discussion #106 Common code](https://github.com/IviFoundation/IviDrivers/discussions/106)
 
 ## Active Discussion Items
 
@@ -24,4 +24,4 @@
 ## Done
 
 ## Other actions
-
+- Create PR for [Discussion Union Type Syntax #118](https://github.com/IviFoundation/IviDrivers/discussions/118)
