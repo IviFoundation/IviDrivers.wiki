@@ -1,5 +1,6 @@
 ## Agenda
 
+- Review PR123 [Vendor as suffix](https://github.com/IviFoundation/IviDrivers/pull/123)
 - [Discussion 106 Common code](https://github.com/IviFoundation/IviDrivers/discussions/106).
 
 ## Active Discussion Items
@@ -15,13 +16,12 @@
 - [CLARIFY THE FORMAT] Correct substitutions: Use the following format: <driver_identifier>
 - [INCOMPLETE] Correct #link - placeholders, one still missing: [IVI Website VPP-9 registration page](#link)
 - [INCOMPLETE] Unify APIs -> API. API -> methods when referring to individual methods. Check the chapter *Base IVI-Python API*
-- Check if the *\<DriverIdentifier\>* substitution is used, and maybe remove it. Do this together with [Discussion #109](https://github.com/IviFoundation/IviDrivers/discussions/109)
-
-## Done
 
 - Replace '  ' (two spaces) with ' ' (one space)
 - Keep one empty line after each chapter name.
-- Create a discussion on allowing *.rst / *.md files
+
+
+## Done
 
 ## Other actions
 
