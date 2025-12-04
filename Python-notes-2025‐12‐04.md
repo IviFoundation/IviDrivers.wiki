@@ -22,7 +22,6 @@
 - [INCOMPLETE] Correct #link - placeholders, one still missing: [IVI Website VPP-9 registration page](#link)
 - [INCOMPLETE] Unify APIs -> API. API -> methods when referring to individual methods. Check the chapter *Base IVI-Python API*
 
-- Replace '  ' (two spaces) with ' ' (one space)
 - Keep one empty line after each chapter name.
 
 
