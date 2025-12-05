@@ -69,7 +69,7 @@
 
   [Notes 2025-11-20](https://github.com/IviFoundation/IviDrivers/wiki/Python-notes-2025%E2%80%9011%E2%80%9020)
 
-  [Notes 2025-12-04](https://github.com/IviFoundation/IviDrivers/wiki/Python-notes-2025%E2%80%9012%E2%80%9004)
+  [Notes 2025-12-04](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9012%E2%80%9011)
 
   [Notes 2025-12-11](https://github.com/IviFoundation/IviDrivers/wiki/Python-notes-2025%E2%80%9012%E2%80%9011)
 
