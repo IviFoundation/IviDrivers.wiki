@@ -1,7 +1,9 @@
 ## Agenda
 
-- PR #123 and PR #128 [Vendor as suffix](https://github.com/IviFoundation/IviDrivers/pull/123) are closed and merged. Review?
-- PR #123 [Union Type Syntax](https://github.com/IviFoundation/IviDrivers/discussions/118)
+- PR #134 [Joe/proposed driver identifier update](https://github.com/IviFoundation/IviDrivers/pull/134)
+- PR #131 [Union Type Syntax](https://github.com/IviFoundation/IviDrivers/pull/131)
+- PR #132 [More typing feedback](https://github.com/IviFoundation/IviDrivers/pull/132)
+- PR #133 [Readme files - *.md vs *.rst format](https://github.com/IviFoundation/IviDrivers/pull/133)
 
 ## Active Discussion Items
 
