@@ -1,6 +1,6 @@
 ## Agenda
 
-- Complete review
+- Full spec review
 
 ## Active Discussion Items
 
