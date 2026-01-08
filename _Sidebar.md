@@ -41,6 +41,8 @@
   
   [Discussion Item Status](https://github.com/IviFoundation/IviDrivers/wiki/Python-Discussion-Item-Status)
   
+  [Notes 2026-01-08]([https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2026%E2%80%9001%E2%80%9008)
+
   [Notes 2025-12-18](https://github.com/IviFoundation/IviDrivers/wiki/Python-Notes-2025%E2%80%9012%E2%80%9018)
 
   [Notes 2025-12-11](https://github.com/IviFoundation/IviDrivers/wiki/Python-notes-2025%E2%80%9012%E2%80%9011)
