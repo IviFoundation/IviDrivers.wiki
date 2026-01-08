@@ -1,5 +1,6 @@
 ## Agenda
 
+- PR https://github.com/IviFoundation/IviDrivers/pull/141
 - Full spec review
 
 ## Active Discussion Items
@@ -15,7 +16,6 @@
 - [INCOMPLETE] Unify APIs -> API. API -> methods when referring to individual methods. Check the chapter *Base IVI-Python API*
 
 - Keep one empty line after each chapter name.
-- Add `-> None` to all the `__init__` methods in the spec
 
 ## Done
 
